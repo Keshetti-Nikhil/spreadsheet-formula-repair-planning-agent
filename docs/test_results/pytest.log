@@ -1,0 +1,24 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.14.5, pytest-9.0.3, pluggy-1.6.0 -- /Users/nikhilkeshetti/Projects/ai-portfolio/projects/spreadsheet-formula-repair-planning-agent/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /Users/nikhilkeshetti/Projects/ai-portfolio/projects/spreadsheet-formula-repair-planning-agent
+configfile: pyproject.toml
+testpaths: tests
+plugins: cov-7.1.0
+collecting ... collected 13 items
+
+tests/test_data.py::test_deterministic[2] PASSED                         [  7%]
+tests/test_data.py::test_deterministic[13] PASSED                        [ 15%]
+tests/test_data.py::test_true_sheet_has_no_errors PASSED                 [ 23%]
+tests/test_data.py::test_bugs_actually_change_something PASSED           [ 30%]
+tests/test_data.py::test_assertions_are_formula_cells PASSED             [ 38%]
+tests/test_engine.py::test_constants_and_add PASSED                      [ 46%]
+tests/test_engine.py::test_div_by_zero_is_error_and_propagates PASSED    [ 53%]
+tests/test_engine.py::test_dangling_reference_is_error PASSED            [ 61%]
+tests/test_engine.py::test_with_cell_is_pure PASSED                      [ 69%]
+tests/test_repair.py::test_true_fix_is_reachable PASSED                  [ 76%]
+tests/test_repair.py::test_error_feedback_clears_errors PASSED           [ 84%]
+tests/test_runner.py::test_end_to_end_smoke PASSED                       [ 92%]
+tests/test_runner.py::test_test_driven_reduces_silent_wrong PASSED       [100%]
+
+============================== 13 passed in 1.46s ==============================
